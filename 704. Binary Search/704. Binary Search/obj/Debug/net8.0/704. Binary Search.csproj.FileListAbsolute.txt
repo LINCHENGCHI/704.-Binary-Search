@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\bin\Debug\net8.0\704. Binary Search.exe
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\bin\Debug\net8.0\704. Binary Search.deps.json
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\bin\Debug\net8.0\704. Binary Search.runtimeconfig.json
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\bin\Debug\net8.0\704. Binary Search.dll
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\bin\Debug\net8.0\704. Binary Search.pdb
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\obj\Debug\net8.0\704. Binary Search.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\obj\Debug\net8.0\704. Binary Search.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\obj\Debug\net8.0\704. Binary Search.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\obj\Debug\net8.0\704. Binary Search.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\obj\Debug\net8.0\704. Binary Search.dll
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\obj\Debug\net8.0\refint\704. Binary Search.dll
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\obj\Debug\net8.0\704. Binary Search.pdb
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\obj\Debug\net8.0\704. Binary Search.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\704. Binary Search\704. Binary Search\obj\Debug\net8.0\ref\704. Binary Search.dll
